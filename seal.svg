@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e9c3af"/><stop offset="1" stop-color="#c98f73"/></linearGradient></defs><circle cx="100" cy="100" r="85" fill="url(#g)"/><text x="100" y="118" font-size="64" text-anchor="middle" fill="white" font-family="Georgia">JJ</text></svg>

@@ -1,1 +1,1 @@
-Reemplaza assets/music.mp3 por tu música favorita y sube a GitHub Pages.
+Proyecto final base para GitHub Pages. Puedes agregar music.mp3 en assets y ajustar textos.
