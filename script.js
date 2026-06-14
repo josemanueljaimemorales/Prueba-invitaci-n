@@ -1,0 +1,1 @@
+const w=document.getElementById('welcome'),i=document.getElementById('invite');enter.onclick=()=>{w.classList.remove('active');i.classList.add('active')};seal.onclick=()=>{gsap.to('#seal',{opacity:0,scale:1.4,duration:.4});gsap.to('#flap',{rotateX:180,transformOrigin:'top center',duration:1});gsap.to('#card',{y:-230,duration:1.3,delay:.2,ease:'back.out(1.2)'})};
